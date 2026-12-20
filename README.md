@@ -27,6 +27,10 @@
 
 ## 本地运行
 
+**一键启动**：双击文件夹里的 `start.bat`，会自动启动服务并打开浏览器（<http://127.0.0.1:8080>）。
+
+手动方式：
+
 ```bash
 # 安装依赖
 npm install
@@ -51,10 +55,11 @@ python serve.py
 ## 目录结构
 
 ```
-med-tracker-web/
+吃药打卡Web/
 ├── index.html
+├── start.bat            # 双击一键启动（起服务 + 打开浏览器）
+├── serve.py             # Python 静态托管 dist 的脚本
 ├── vite.config.js
-├── serve.py              # Python 静态托管 dist 的脚本
 ├── package.json
 ├── .gitignore
 └── src/
