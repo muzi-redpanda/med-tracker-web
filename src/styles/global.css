@@ -1,0 +1,88 @@
+:root {
+  --bg: #F4F7F3;
+  --text: #22312C;
+  --sub: #9BA5A1;
+  --green: #2E9E7E;
+  --green-2: #47BFA0;
+  --line: #F2F6F3;
+  --orange: #F8863F;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { height: 100%; }
+
+body {
+  background: #E7EEEA;
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: var(--bg);
+  box-shadow: 0 0 40px rgba(34, 90, 74, 0.08);
+}
+
+.page {
+  min-height: 100vh;
+  padding: 20px 18px 110px;
+}
+
+.card {
+  background: #FFFFFF;
+  border-radius: 24px;
+  padding: 24px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 20px rgba(34, 90, 74, 0.05);
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.card-sub {
+  font-size: 13px;
+  color: var(--sub);
+}
+
+.empty {
+  padding: 28px 0;
+  text-align: center;
+  font-size: 14px;
+  color: #AFB9B4;
+  line-height: 1.7;
+}
+
+.ghost-btn {
+  margin-top: 14px;
+  height: 56px;
+  border-radius: 16px;
+  border: 1px solid #DCEBE3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  color: var(--green);
+}
+
+.ghost-btn:active { background: #F5FAF7; }
+
+.more-link {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 14px;
+  color: #A9B3AE;
+}
