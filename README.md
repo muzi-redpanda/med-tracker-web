@@ -55,7 +55,7 @@ python serve.py
 ## 目录结构
 
 ```
-吃药打卡Web/
+吃药打卡web项目/
 ├── index.html
 ├── start.bat            # 双击一键启动（起服务 + 打开浏览器）
 ├── serve.py             # Python 静态托管 dist 的脚本
